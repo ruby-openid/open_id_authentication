@@ -1,7 +1,4 @@
 {
-  "gemfiles/modular/style_local.gemfile:3010284027": [
-    [71, 23, 20, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1851388465]
-  ],
   "lib/open_id_authentication/result.rb:2782702795": [
     [32, 7, 35, "Performance/InefficientHashSearch: Use `#key?` instead of `#keys.include?`.", 2875436881]
   ]
